@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | World of Accordions Museum</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>AWAM</h2>
+                <span>A World of Accordions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="legendary.html" class="nav-link">Legendary</a></li>
+                <li><a href="visit.html" class="nav-link">Visit</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="support.html" class="nav-link">Support</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our team for visits, events, donations, and general information</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Primary Contact -->
+    <section class="primary-contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-card primary">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>General Information</h3>
+                    <p>For all general information requests and visitor inquiries</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> info@worldofaccordions.org</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>Museum and appointment scheduling</p>
+                    <div class="contact-details">
+                        <p><strong>Museum:</strong> (715) 395-2787</p>
+                        <p><strong>Cell:</strong> (218) 393-0245</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Address</h3>
+                    <p>Visit us at our location in Superior, Wisconsin</p>
+                    <div class="contact-details">
+                        <p>A World of Accordions Museum<br>
+                        Harrington ARTS Center<br>
+                        1401 Belknap Street<br>
+                        Superior, WI 54880</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <h2>Send Us a Message</h2>
+            <div class="form-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Please select a subject</option>
+                            <option value="visit">Planning a Visit</option>
+                            <option value="group-visit">Group Visit Inquiry</option>
+                            <option value="events">Events & Concerts</option>
+                            <option value="seminars">Seminars & Workshops</option>
+                            <option value="donations">Donations & Membership</option>
+                            <option value="volunteer">Volunteer Opportunities</option>
+                            <option value="research">Research & Library Access</option>
+                            <option value="traveling">Traveling Museum Services</option>
+                            <option value="general">General Information</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Please tell us how we can help you..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="how-heard">How did you hear about us?</label>
+                        <select id="how-heard" name="how-heard">
+                            <option value="">Please select</option>
+                            <option value="website">Website Search</option>
+                            <option value="social-media">Social Media</option>
+                            <option value="referral">Friend/Family Referral</option>
+                            <option value="newsletter">Newsletter</option>
+                            <option value="music-festival">Music Festival/Convention</option>
+                            <option value="news-article">News Article</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specific Contact Information -->
+    <section class="specific-contacts">
+        <div class="container">
+            <h2>Specialized Contact Information</h2>
+            <div class="specialized-grid">
+                <div class="specialized-card">
+                    <div class="specialized-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Seminar Registration</h3>
+                    <p>For Internal Accordion Construction and Basic Maintenance Seminar</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> accordion@sprynet.com</p>
+                        <p><strong>Registration deadline:</strong> February 15, 2015</p>
+                        <p><strong>Fee:</strong> $100.00</p>
+                    </div>
+                </div>
+                
+                <div class="specialized-card">
+                    <div class="specialized-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Concert Hall Events</h3>
+                    <p>Hanni Strahl Concert Hall and Helen and Theodore Miller Concert Series</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> info@worldofaccordions.org</p>
+                        <p><strong>Phone:</strong> (715) 395-2787</p>
+                        <p>For event bookings and concert information</p>
+                    </div>
+                </div>
+                
+                <div class="specialized-card">
+                    <div class="specialized-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>ARTS School</h3>
+                    <p>Accordion-Concertina Repair and Technicians' School</p>
+                    <div class="contact-details">
+                        <p><strong>Director:</strong> Dr. Helmi Strahl Harrington, Ph.D.</p>
+                        <p><strong>Email:</strong> accordion@sprynet.com</p>
+                        <p>For repair training and certification programs</p>
+                    </div>
+                </div>
+                
+                <div class="specialized-card">
+                    <div class="specialized-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Traveling Museum</h3>
+                    <p>AWAM Traveling Museum services for conventions and festivals</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> info@worldofaccordions.org</p>
+                        <p><strong>Phone:</strong> (715) 395-2787</p>
+                        <p>For booking traveling exhibitions and workshops</p>
+                    </div>
+                </div>
+                
+                <div class="specialized-card">
+                    <div class="specialized-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Research & Library</h3>
+                    <p>Accordion Resource Center Libraries access</p>
+                    <div class="contact-details">
+                        <p><strong>Research rate:</strong> $40.00 per hour</p>
+                        <p><strong>Email:</strong> info@worldofaccordions.org</p>
+                        <p>For research appointments and access procedures</p>
+                    </div>
+                </div>
+                
+                <div class="specialized-card">
+                    <div class="specialized-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Instrument Services</h3>
+                    <p>Repair, restoration, and appraisal services</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> accordion@sprynet.com</p>
+                        <p><strong>Phone:</strong> (218) 393-0245</p>
+                        <p>For instrument assessment and repair services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board of Directors Contact -->
+    <section class="board-contacts">
+        <div class="container">
+            <h2>Board of Directors</h2>
+            <div class="board-content">
+                <p class="lead">Connect with our leadership team for specific matters</p>
+                
+                <div class="board-list">
+                    <div class="board-item">
+                        <h3>Executive Board</h3>
+                        <div class="executive-grid">
+                            <div class="executive-member">
+                                <h4>Helmi Harrington, Ph.D.</h4>
+                                <p class="title">President & Curator</p>
+                                <p>For museum operations, research inquiries, and educational programs</p>
+                            </div>
+                            <div class="executive-member">
+                                <h4>Kevin Friedrich</h4>
+                                <p class="title">Vice President</p>
+                                <p>International relations and performance programs</p>
+                            </div>
+                            <div class="executive-member">
+                                <h4>Jane Christison</h4>
+                                <p class="title">Secretary</p>
+                                <p>Administrative matters and board communications</p>
+                            </div>
+                            <div class="executive-member">
+                                <h4>Robert Dingmann</h4>
+                                <p class="title">Treasurer</p>
+                                <p>Financial matters and donor relations</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="board-item">
+                        <h3>Directors</h3>
+                        <div class="directors-grid">
+                            <div class="director-name">Joanna Darrow</div>
+                            <div class="director-name">Charles Harrington</div>
+                            <div class="director-name">Mike Middleton</div>
+                            <div class="director-name">Bill Palmer</div>
+                            <div class="director-name">Shelby Setnikar</div>
+                            <div class="director-name">Hanni Harrington Wrencher</div>
+                        </div>
+                    </div>
+                    
+                    <div class="board-item">
+                        <h3>Contact Method</h3>
+                        <p>All board members can be reached through the main museum contact information. Please specify the nature of your inquiry when contacting us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Directions -->
+    <section class="location-contact">
+        <div class="container">
+            <h2>Location & Directions</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="address-detailed">
+                        <h3>A World of Accordions Museum</h3>
+                        <p><strong>Part of Harrington ARTS Center</strong></p>
+                        <p>1401 Belknap Street<br>Superior, Wisconsin 54880</p>
+                    </div>
+                    
+                    <div class="directions-detailed">
+                        <h3>Directions</h3>
+                        <div class="direction-item">
+                            <h4>From Minneapolis/St. Paul</h4>
+                            <p>Take I-35 North to the Superior, WI exit. The museum is located just minutes from the Minnesota border.</p>
+                        </div>
+                        <div class="direction-item">
+                            <h4>From Duluth, MN</h4>
+                            <p>Cross the Blatnik Bridge to Superior, WI. The museum is a short drive from the bridge.</p>
+                        </div>
+                        <div class="direction-item">
+                            <h4>Parking</h4>
+                            <p>Free on-site parking is available for all visitors.</p>
+                        </div>
+                        <div class="direction-item">
+                            <h4>Accessibility</h4>
+                            <p>Our facility is fully accessible with wheelchair access to all areas.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-placeholder">
+                    <div class="image-placeholder large">
+                        <i class="fas fa-map"></i>
+                        <p>Interactive Map</p>
+                        <small>1401 Belknap Street, Superior, WI</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Availability -->
+    <section class="hours-contact">
+        <div class="container">
+            <h2>Hours & Availability</h2>
+            <div class="hours-content">
+                <div class="hours-item">
+                    <div class="hours-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <div class="hours-details">
+                        <h3>Regular Hours</h3>
+                        <p><strong>Open by Appointment</strong></p>
+                        <p>Please contact us to schedule your visit. We accommodate individual and group tours by appointment.</p>
+                    </div>
+                </div>
+                
+                <div class="hours-item">
+                    <div class="hours-icon">
+                        <i class="fas fa-concert-bill"></i>
+                    </div>
+                    <div class="hours-details">
+                        <h3>Concert Hall Events</h3>
+                        <p>Special performances and events are scheduled throughout the year.</p>
+                        <p>Contact us for current event schedules and booking information.</p>
+                    </div>
+                </div>
+                
+                <div class="hours-item">
+                    <div class="hours-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="hours-details">
+                        <h3>ARTS School</h3>
+                        <p>Workshops and seminars are scheduled based on demand.</p>
+                        <p>Check our events page for upcoming seminars and contact us for private instruction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contact -->
+    <section class="emergency-contact">
+        <div class="container">
+            <h2>Important Information</h2>
+            <div class="emergency-content">
+                <div class="emergency-item">
+                    <h3>Advance Booking Recommended</h3>
+                    <p>To ensure the best experience and availability of our docents and staff, we recommend contacting us in advance to arrange your visit.</p>
+                </div>
+                
+                <div class="emergency-item">
+                    <h3>Response Time</h3>
+                    <p>We typically respond to inquiries within 2-3 business days. For urgent matters, please call during our contact hours.</p>
+                </div>
+                
+                <div class="emergency-item">
+                    <h3>Tax Deductibility</h3>
+                    <p>Please note - Tax-exempt status of our organization is pending IRS approval. Contact us for current status before making tax-deductible contributions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>We Look Forward to Hearing From You!</h2>
+                <p>Whether you're planning a visit, interested in our programs, or want to support our mission, we're here to help.</p>
+                <div class="cta-buttons">
+                    <a href="visit.html" class="btn btn-primary">Plan Your Visit</a>
+                    <a href="events.html" class="btn btn-secondary">View Events</a>
+                    <a href="support.html" class="btn btn-outline">Support Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AWAM</h3>
+                    <p>A World of Accordions Museum<br>
+                    Superior, Wisconsin, USA</p>
+                    <p class="footer-subtitle">Preserving accordion heritage since 1993</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="visit.html">Visit</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="support.html">Donate</a></li>
+                        <li><a href="support.html">Membership</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 A World of Accordions Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
